@@ -6,6 +6,7 @@
 
 ## About Our Project...
 We are based on the following project... https://github.com/lacrossebjorne/RockPaperScissors
+위 주소에서 기본 가위바위보 어플 코드를 가져와서 우리가 더 많은 기능과 디자인을 추가했다.
 
 We will add some functions and make application look beautiful.
 
@@ -23,7 +24,7 @@ We will add some functions and make application look beautiful.
      
 2. Making the completive game like jangpungkiugi whose graphic and strucures are simple.I want to upload it to the Play Store sometime with a high quality result.
      
-     - 장풍키우기라는 게임이 플레이스토에 있는데 그 게임은 그래픽도 게임 구조도 간단하지만 상당히 완성도가 높았다. 
+     - 장풍키우기라는 게임이 플레이스토어에 있는데 그 게임은 그래픽도 게임 구조도 간단하지만 상당히 완성도가 높았다. 
       우리의 게임도 간단해도 완성도가 높은 어플로 언젠가 플레이스토어에 올려보고 싶다.
 
 ##Directing point
@@ -39,13 +40,18 @@ We will add some functions and make application look beautiful.
 ## Things we can do
 
 1. Play classic Rock-Paper-Scissors
-
+    
 2. Play Mugjjippa
     묵찌빠에 대한 도움말을 추가할 예정
+
 3. Play gamble mode
+   아직 미완성인 부분이다. 현재는 승일때만 고정 금액이 벌리도록 해두었으나 룰렛 기능과 현재 보유금액을 추가할 예정
 
 4. See the rank
+   게임이 끝난후 닉네임을 입력받아 승수가 많은 순으로 출력해준다.
 
+5. Set your Life
+   목숨의 개수는 기본 3개 본인이 설정할 수도 있다.
 
 
 ##Licence & Language
